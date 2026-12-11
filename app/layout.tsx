@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Cuerpo de Bomberos | Protección y Servicio",
-  description: "Sitio institucional de bomberos dedicado a la prevención y atención de emergencias.",
+  title: "Compañía de Bomberos | Prototipo Premium",
+  description: "Prototipo institucional premium para una compañía de bomberos.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
